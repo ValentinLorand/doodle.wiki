@@ -1,5 +1,5 @@
 The goal here is to dockeriez each part of the application.
-The application is split in five parts : database + mail + etherpad + quarkus + front.
+The application is split in five parts : database + mail + etherpad + quarkus + nginx.
 
 ## First level : Dockerization in 2 parts 
 
@@ -8,7 +8,6 @@ The application is split in five parts : database + mail + etherpad + quarkus + 
 A) Generate artefacts
 ```bash
 cd api
-
 ./mvnw package -DskipTests
 ```
 
@@ -17,12 +16,12 @@ B) Run backend
 docker-compose -f ./docker-compose.prod.yaml up --build
 ```
 
-### 2- Front : front.
+### 2- Front : nginx.
 
 A) Generate artefacts
 ```bash
 cd front
-docker-compose up --build
+npm install
 npx ng build
 ```
 
