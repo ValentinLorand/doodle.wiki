@@ -34,4 +34,18 @@ docker run -it -p 80:80 --network=api_intranet doodle/front
 
 ## Second level : All application runnable from one docker-compose
 
- 
+To gain time in building app, it's a good practise to gives to the devs to launch all the applications with the 5 containers in less command as possible. 
+
+A) Generate artefacts
+```
+./generate_artefacts.sh
+```
+
+B) Run application
+```
+docker-compose.yml up --build
+```
+
+C) Test application
+
+Go to [http://localhost/](http://localhost/) to test the good functionment
