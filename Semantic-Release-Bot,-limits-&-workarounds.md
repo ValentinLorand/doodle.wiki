@@ -1,0 +1,1 @@
+Here i'll explain what are the problems of using cycjimmy release bot. And how to avoid/by pass them.
