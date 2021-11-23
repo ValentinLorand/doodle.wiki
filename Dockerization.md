@@ -9,7 +9,7 @@ A) Generate artefacts
 ```bash
 cd api
 docker-compose up --build
-npx ng deploy
+npx ng build
 ```
 
 B) Run backend
