@@ -29,7 +29,7 @@ B) Run frontend
 ```bash
 cd front
 docker build -t doodle/front .
-docker run -p 80:80 doodle/front
+docker run -it -p 80:80 --network=api_intranet doodle/front
 ```
 
 ## Second level : All application runnable from one docker-compose
