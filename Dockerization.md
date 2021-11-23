@@ -8,8 +8,8 @@ The application is split in five parts : database + mail + etherpad + quarkus + 
 A) Generate artefacts
 ```bash
 cd api
-docker-compose up --build
-npx ng build
+
+./mvnw package -DskipTests
 ```
 
 B) Run backend
@@ -22,7 +22,8 @@ docker-compose -f ./docker-compose.prod.yaml up --build
 A) Generate artefacts
 ```bash
 cd front
-./mvnw package -DskipTests
+docker-compose up --build
+npx ng build
 ```
 
 B) Run frontend
