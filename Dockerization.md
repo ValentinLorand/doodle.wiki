@@ -22,7 +22,7 @@ A) Generate artefacts
 ```bash
 cd front
 npm install
-npx ng build
+npm run build
 ```
 
 B) Run frontend
