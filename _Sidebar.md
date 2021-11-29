@@ -6,6 +6,8 @@
 
 #### [[Setup CI]]
 
+#### [[Github secrets]]
+
 #### [[Clair]]
 
 #### [Semantic-Release-Bot](https://github.com/ValentinLorand/doodle/wiki/Semantic-Release-Bot,-limits-&-workarounds)
