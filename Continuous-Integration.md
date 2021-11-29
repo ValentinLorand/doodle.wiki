@@ -77,7 +77,13 @@ jobs:
         run: *myCommand*
 ```
 ### Credentials management
-
+Although we have chosen not to keep this element, it is possible to define secrets in the repository. These secrets store identifiers for github for example. Here, the semantic release action executed its changes as one of us. (To know more about secrets : [Github Secrets](https://github.com/ValentinLorand/doodle/wiki/Secrets)).
+```
+      - name: Action For Semantic Release
+        uses: cycjimmy/semantic-release-action@v2.6.0
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+```
 ### Time out
 The steps can have a failure condition linked to the execution time, thanks to the keyword *timeout-minutes*. For instance :
 ```
