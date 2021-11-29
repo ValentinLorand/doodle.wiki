@@ -9,3 +9,14 @@ Well known librairies are the most targeted ones (E.g. : [UAParser.js,  October 
 **Any account can be corrupted** and **any contributor might make use of social engineering** to do malicious actions : 
 1) Embrace a strong role based access control (RBAC) policy : give users a precise role with precise permissions
 2) Generate tokens with minimal permissions scopes and a short expiration
+
+## Social engineering
+Implement security trainings in your company/team :
+1) Send homemade and disabled phishing emails to sensibilize people on phishing
+2) Do not plug in any USB key found in the corridor
+3) Encrypt hard drives, on Windows using Bitlocker.
+4) Make local resources only available in LAN and use a VPN to access it from the internet.
+5) Lock your sessions when leaving the computer
+
+<img src="https://github.com/ValentinLorand/doodle/blob/images/images/email.png?raw=true"></img>
+
