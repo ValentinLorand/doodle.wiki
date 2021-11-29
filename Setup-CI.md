@@ -45,7 +45,7 @@ Each step corresponds to the execution of a command in the working environment, 
       - name: Setup Java 11
         uses: actions/setup-java@v2
         with:
-          distribution: 'zulu' # See 'Supported distributions' for available options
+          distribution: 'zulu'
           java-version: '11'
 
         ...
@@ -58,7 +58,24 @@ Workflows work in cascade, meaning if a step fails, the associated job fails and
 
 ## Few Tips
 ### Manually trigered workflow
+You can add *workflow-dispatch:* at the beginning of the worklow configuration in the .yaml file in order to allow manual triggers on jobs.
+
 ### Environment variables
+It is possible to define environment variables for each jobs and use it in steps. This example allows you to define the path to the working directory :
+```
+jobs:
+  (...)
+  CI-Front:
+    runs-on: ubuntu-latest
+    env:
+      working-directory: ./front
+
+    steps:
+      (...)
+      - name: My Step name
+        working-directory: ${{env.working-directory}}
+        run: *myCommand*
+```
 ### Credentials management
 ### Time out
 ### Multiple configuration for developpment tool
