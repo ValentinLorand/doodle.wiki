@@ -77,7 +77,15 @@ jobs:
         run: *myCommand*
 ```
 ### Credentials management
+
 ### Time out
+The steps can have a failure condition linked to the execution time, thanks to the keyword *timeout-minutes*. For instance :
+```
+      - name: Run Unit Tests
+        working-directory: ${{env.working-directory}}
+        timeout-minutes: 5
+        run: npm run ci:test
+```
 
 ### Multiple configuration for developpment tool
 
