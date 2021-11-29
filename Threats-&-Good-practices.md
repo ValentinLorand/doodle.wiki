@@ -18,3 +18,5 @@ Your personal git installation can also be compromised
 <img src="https://raw.githubusercontent.com/ValentinLorand/doodle/images/images/verified.png"></img>
 
 4) Secure your Gitlab/Github/Bitbucket account with [2FA (two factor authentication)](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/about-two-factor-authentication)
+
+5) Define a well defined Git flow, with cross-developer validations, merge requests, and do not short-circuit the CI and quality gates.
