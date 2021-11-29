@@ -6,16 +6,16 @@ We tried to implement DevOps solutions to the doodle projects with a *security c
 
 We also provided *code quality practices* such as testing, linting, and static analysis as code quality is part of good practices for security concerns, also, it allows us to setup a rich CI with very common steps.
 
-#### [[Dockerization]]
+#### :one: [[Dockerization]]
 
-#### [[Setup CI]]
+#### :two: [Continous Integration](Setup CI)
 
-#### [Github Actions](Github-Actions,-limits-&-workarounds)
+#### :three: [Github Actions](Github-Actions,-limits-&-workarounds)
 
-#### [[Secrets]]
+#### :four: [[Secrets]]
 
-#### [[Git and security]]
+#### :five: [[Git and security]]
 
-#### [Threats & Good practices](https://github.com/ValentinLorand/doodle/wiki/Threats-&-Good-practices)
+#### :six: [Threats & Good practices](https://github.com/ValentinLorand/doodle/wiki/Threats-&-Good-practices)
 
 made by Léo Rolland, Nicolas Poirier, Guillaume Malherbe and Valentin Lorand.
