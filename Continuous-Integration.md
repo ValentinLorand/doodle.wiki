@@ -94,7 +94,7 @@ The steps can have a failure condition linked to the execution time, thanks to t
 ```
 
 ### Multiple configuration for developpment tool
-You can also test several configurations simultaneously using a matrix. It will duplicate the job (adding a suffix containing the version number). L'appel à la variable de numéro de version se fait comme pour les variables d'environnements : *${{myVar}}*.
+You can also test several configurations simultaneously using a matrix. It will duplicate the job (adding a suffix containing the version number). The call to the version number variable is done as for the environment variables : *${{myVar}}*.
 ```
   CI-Front:
     runs-on: ubuntu-latest
@@ -106,9 +106,18 @@ You can also test several configurations simultaneously using a matrix. It will 
         node-version: [14.x, 16.x]
 ```
 
+# Security concerns
+
+Scan Docker Images
+
+Moreover, as there is no secure code without quality, we also implemented some code quality practices.
+
 # Code quality pratices
 
-# Security concerns
+Linter
+E2E
+Unit tests
+Les trucs en + quon a pas mis :  code coverage.
 
 # Our CI/CD
 
