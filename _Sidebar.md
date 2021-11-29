@@ -6,6 +6,6 @@
 
 ### [[Clair]]
 
-### [[Semantic-Release-Bot-limits-&-workarounds]]
+### [[Semantic-Release-Bot,-limits-&-workarounds]]
 
 ---
