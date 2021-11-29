@@ -6,3 +6,5 @@ For this project, we decided to use github secrets. Github gives us the possibil
 ## Github secret
 
 ### Scope
+
+## Environment variable
