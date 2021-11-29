@@ -23,4 +23,4 @@ Concerning the credential issue, we explore a great solution : [Github secrets](
 
 # Documentation
 
-The official documentation is very rich and clear, so don't hesitate to stop by: [Understanding Github actions](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions)
+The official documentation is very rich and clear, so don't hesitate to stop by: [Understanding Github actions](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions).
