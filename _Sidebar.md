@@ -14,4 +14,4 @@
 
 #### [Github Actions](Github-Actions,-limits-&-workarounds)
 
-### [Threats & Good practices](https://github.com/ValentinLorand/doodle/wiki/Threats-&-Good-practices)
+#### [Threats & Good practices](https://github.com/ValentinLorand/doodle/wiki/Threats-&-Good-practices)
