@@ -1,4 +1,4 @@
-# How the CI/CD workflow works
+# How the CI workflow works
 
 ## Workflow structure
 We have chosen to use a single workflow for the realization of our CI/CD (it is possible to configure different workflows, to perform different actions depending on the updated branch). In our case, the workflow is triggered if a commit is push on the master branch (it's possible to trigger it for pull requests otherwise). The field name correspons to the name of the workflow.
@@ -18,14 +18,14 @@ Our workflow is divided into 3 jobs: a CI for the front, a CI for the back, and 
       ...
     CI-Back:
       ...
-    CD:
+    CI-Docker:
       ...
 ```
 
-The CD job is set up to run only if the two CIs are running correctly. 
+The *CI-Docker* job is set up to run only if the two CIs are running correctly. 
 
 ```
-  CD:
+  CI-Docker:
     needs: [ CI-Front, CI-Back ]
 ```
 
@@ -78,6 +78,7 @@ jobs:
 ```
 ### Credentials management
 ### Time out
+
 ### Multiple configuration for developpment tool
 
 # Code quality pratices
