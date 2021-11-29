@@ -1,4 +1,6 @@
-# 
+# Code quality pratices
+
+# Security concerns
 
 # Our CI/CD
 
