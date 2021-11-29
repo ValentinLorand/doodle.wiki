@@ -12,7 +12,7 @@ We also provided *code quality practices* such as testing, linting, and static a
 
 #### [Github Actions](Github-Actions,-limits-&-workarounds)
 
-#### [[Github secrets]]
+#### [[Secrets]]
 
 #### [[Git and security]]
 
