@@ -20,3 +20,7 @@ Here are the two black points that we found in the use of github actions: the ma
 We have identified some solutions. First of all there is a certification of github actions, in the sense that they are validated by Github. So they are logically safer than github actions from unknown people. If you can't find a version verified by Github, there is a solution but it takes time: you make a fork of the github action and you check the whole code, and you fix its state so that nobody adds malicious code. To choose within a duplicate, it is preferable to chose the most known Github actions projects as a basis for our fork because they could be tested by other users (we still have to check the code).
 
 Concerning the credential issue, we explore a great solution : [Github secrets](https://github.com/ValentinLorand/doodle/wiki/Github-secrets). You will find using the hyperlink all the elements on them, and how we manage to use them in our CI/CD. 
+
+# Documentation
+
+The official documentation is very rich and clear, so don't hesitate to stop by: [Understanding Github actions](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions)
