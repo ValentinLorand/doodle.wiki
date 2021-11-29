@@ -1,8 +1,11 @@
 ## Main menu
 
 ### [[Home]]
-### [[Clair]]
+
 ### [[Dockerization]]
+
+### [[Clair]]
+
 ### [[Semantic-Release-Bot-limits-&-workarounds]]
 
 ---
