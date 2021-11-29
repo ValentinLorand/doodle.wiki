@@ -6,7 +6,10 @@ All these automation elements are very popular in the world of devops as deploym
 
 # Github actions we used in the project
 
-
+Here are some Github actions we used:
+- [Sementic release action](https://github.com/cycjimmy/semantic-release-action) generates release notes with each push on master, closes the issues and comment them (depending on commit message).
+- [Scan action](https://github.com/anchore/scan-action) analyze docker images
+- [Docker actions](https://github.com/marketplace/actions/build-and-push-docker-images) les actions officielles de Docker pour le build
 
 # Limits 
 
