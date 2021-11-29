@@ -33,7 +33,28 @@ Each job has its own operating system and is separated into steps that are perfo
 ```
   CI-Front:
     runs-on: ubuntu-latest
+    steps:
+      - name:
+        ...
+      - name: 
+        ...
 ```
+
+Each step corresponds to the execution of a command in the working environment, or to the call of a github action. You can add parameters usingthe keyword *with*. Here are some examples :
+```
+      - name: Setup Java 11
+        uses: actions/setup-java@v2
+        with:
+          distribution: 'zulu' # See 'Supported distributions' for available options
+          java-version: '11'
+
+        ...
+
+      - name: Install Dependencies
+        run: npm install
+```
+
+Workflows work in cascade, meaning if a step fails, the associated job fails and the worflow too.
 
 ## Few Tips
 ### Manually trigered workflow
