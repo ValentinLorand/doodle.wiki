@@ -18,6 +18,4 @@ We also provided *code quality practices* such as testing, linting, and static a
 
 #### [Threats & Good practices](https://github.com/ValentinLorand/doodle/wiki/Threats-&-Good-practices)
 
-#### [[Clair]]
-
 made by Léo Rolland, Nicolas Poirier, Guillaume Malherbe and Valentin Lorand.
