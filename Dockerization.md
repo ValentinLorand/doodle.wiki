@@ -2,9 +2,9 @@ The goal here is to fully-dockerize the application.
 
 The application is split in five images : database(EXT) + mail(EXT) + etherpad(EXT) + quarkus(BUILT) + nginx(BUILT).
 
-Having a dockerize application is nowadays a standard. Docker gives us the possibility to control more finely the environment in which the application runs. Ports control, libraries installed. Be able to deploy our application in containers is an important step in a DevOps approch.
+Having a dockerizez application is nowadays an industry standard. Docker gives us the possibility to control more finely the environment in which the application runs. Ports control, libraries installed. Be able to deploy our application in containers is an important step in a DevOps approach.
 
-One of the good security practises is to build our images from scratch as possible. So we decided to build our two personnal images from **alpine** image which is a basic docker image (size : 5MB). Then, we install the required libraries for the proper functioning of the application.
+One of the good security practices is to build our images from scratch as possible. In doing so, we avoid corruption by tier dependency or tier docker layer. So we decided to build our two personnal images from **alpine** image which is a basic docker image (size : 5MB). Then, we install the required libraries for the proper functioning of the application.
 
 Here an example of Dockerfile which build the front image with these security concerns : 
 ```dockerfile
