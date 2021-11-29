@@ -94,6 +94,17 @@ The steps can have a failure condition linked to the execution time, thanks to t
 ```
 
 ### Multiple configuration for developpment tool
+You can also test several configurations simultaneously using a matrix. It will duplicate the job (adding a suffix containing the version number). L'appel à la variable de numéro de version se fait comme pour les variables d'environnements : *${{myVar}}*.
+```
+  CI-Front:
+    runs-on: ubuntu-latest
+    env:
+      working-directory: ./front
+
+    strategy:
+      matrix:
+        node-version: [14.x, 16.x]
+```
 
 # Code quality pratices
 
