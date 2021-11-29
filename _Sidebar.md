@@ -1,11 +1,14 @@
 ## Main menu
 
+---
+
 ### [[Home]]
 
-### [[Dockerization]]
+#### [[Dockerization]]
 
-### [[Clair]]
+#### [[Setup CI]]
 
-### [Semantic-Release-Bot](https://github.com/ValentinLorand/doodle/wiki/Semantic-Release-Bot,-limits-&-workarounds)
+#### [[Clair]]
 
----
+#### [Semantic-Release-Bot](https://github.com/ValentinLorand/doodle/wiki/Semantic-Release-Bot,-limits-&-workarounds)
+
