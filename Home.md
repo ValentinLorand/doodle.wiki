@@ -8,7 +8,7 @@ We also provided *code quality practices* such as testing, linting, and static a
 
 #### :one: [[Dockerization]]
 
-#### :two: [[Continous Integration]]
+#### :two: [Continous Integration](Continous-Integration)
 
 #### :three: [Github Actions](Github-Actions,-limits-&-workarounds)
 
