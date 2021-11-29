@@ -12,4 +12,4 @@ Well known librairies are the most targeted ones (E.g. : [UAParser.js,  October 
 Your personal git installation can also be compromised
 1) Do not use login by password, git passwords are stored in `~/.git-credentials` in a clear format.
 2) Login using SSH public keys
-3) [Use GPG keys for commit signature](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
+3) [Use GPG keys for commit signature](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits). It permits to prove that the code you pushed came from you, was protected by a 4096 bit private key, with a passphrase and wasn't changed/altered while sending it to the remote repository.
