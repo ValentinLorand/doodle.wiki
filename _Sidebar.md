@@ -1,5 +1,8 @@
-Main menu
-[[Home]]
-[[Clair]]
-[[Dockerization]]
-[[Semantic-Release-Bot,-limits-&-workarounds]]
+## Main menu
+
+### [[Home]]
+### [[Clair]]
+### [[Dockerization]]
+### [[Semantic-Release-Bot-limits-&-workarounds]]
+
+---
