@@ -67,7 +67,7 @@ A) Generate artefacts
 
 B) Run application
 ```
-docker-compose.yml up --build
+docker-compose up --build
 ```
 
 C) Test application
