@@ -1,7 +1,5 @@
 ## Main menu
 
----
-
 ### [[Home]]
 
 #### [[Dockerization]]
