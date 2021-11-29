@@ -6,10 +6,6 @@ We tried to implement DevOps solutions to the doodle projects with a *security c
 
 We also provided *code quality practices* such as testing, linting, and static analysis as code quality is part of good practices for security concerns, also, it allows us to setup a rich CI with very common steps.
 
-## Main menu
-
-### [[Home]]
-
 #### [[Dockerization]]
 
 #### [[Setup CI]]
