@@ -8,9 +8,19 @@ Environment secrets are visible only in a specific environnement of execution of
 
 ## :two: Tokens
 
+With github, we can generate a personal token in the user's settings. This token can be used to do some automatics actions as the concerned user. 
+
+![](https://github.com/ValentinLorand/doodle/blob/images/images/scopes.png)
+
+This is not a very secure way because all the actions as done by taking the name of the user. If someone takes the control of the autamic process, he will be able to make actions as
+
+Thanks to Github, it's possible to use a GITHUB_TOKEN directly in the CI. Each time the CI is starting, github create a new token. Then, we can use this token to do some actions like a commit, a merge, a release, a push. 
+
 ## :three: Environment variable
 
-In order to protect the Mysql credentials and some others variables which depending of the environment, we created a .env file which is necessary to start the applications.
+In order to protect the Mysql credentials and some others variables which depending of the environment, we created a .env file which is necessary to start the containers running the application.
+
+Here, you can find an example the env file :
 
 ```env
 MYSQL_ROOT_PASSWORD=<password>
