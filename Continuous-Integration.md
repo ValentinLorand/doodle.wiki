@@ -106,18 +106,13 @@ You can also test several configurations simultaneously using a matrix. It will 
         node-version: [14.x, 16.x]
 ```
 
-# Security concerns
+# Security concerns & code quality pratices
 
-Scan Docker Images
+In addition to the best practices we implemented and documented for this project, we wanted to implement security analysis within the CI system. For this purpose, we used a Github action that analyzes the Docker images built by the CI. 
 
-Moreover, as there is no secure code without quality, we also implemented some code quality practices.
+Like Clair, this action scans the (Docker) image dependencies to detect possible known vulnerabilities. The scanner compares the image components with a database of flaws. It allows to list and categorize (low, medium, high, critical) the sources of security breaches in the project, and depending on its settings, cause a failure on the job. All the flaws found are described in detail and the scanner often proposes a fix (dependency update, version change).
 
-# Code quality pratices
-
-Linter
-E2E
-Unit tests
-Les trucs en + quon a pas mis :  code coverage.
+Moreover, as there is no secure code without quality, we also implemented some code quality practices. So we find in our CI a linter, and unit tests. We would have liked (with more time) to integrate in our CI other elements like End to End tests, or automated code coverage in the CI.
 
 # Our CI/CD
 
