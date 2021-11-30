@@ -10,9 +10,11 @@ Environment secrets are visible only in a specific environnement of execution of
 
 With github, we can generate a personal token in the user's settings. This token can be used to do some automatics actions as the concerned user. 
 
+Before generating a token, we must define the scopes of the token. A secure pratice is to only select the necessary scopes to reduice as possible de access rights of the token.
+
 ![](https://github.com/ValentinLorand/doodle/blob/images/images/scopes.png)
 
-This is not a very secure way because all the actions as done by taking the name of the user. If someone takes the control of the autamic process, he will be able to make actions as
+This is not a very secure way because all the actions are done by taking the name of the user. The secure way is to create a 'fake' account which is only useful for automatic tasks.
 
 Thanks to Github, it's possible to use a GITHUB_TOKEN directly in the CI. Each time the CI is starting, github create a new token. Then, we can use this token to do some actions like a commit, a merge, a release, a push. 
 
@@ -32,3 +34,5 @@ HOSTNAME_ETHERPAD=<hostname>
 HOSTNAME_MAIL=<hostname>
 HOSTNAME_DB=<hostname>
 ```
+
+This allows us not to put our secrets directly into our source code. The same code will then be sent to the remote github directory.
