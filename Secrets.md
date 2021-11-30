@@ -20,9 +20,9 @@ Thanks to Github, it's possible to use a GITHUB_TOKEN directly in the CI. Each t
 
 ## :three: Environment variable
 
-In order to protect the Mysql credentials and some others variables which depending of the environment, we created a .env file which is necessary to start the containers running the application.
+In order to protect **MYSQL** credentials and some other variables which depending of the environment, we created a `.env` file which is necessary to start the containers running the services.
 
-Here, you can find an example the env file :
+Here, you can find an example of env file :
 
 ```env
 MYSQL_ROOT_PASSWORD=<password>
@@ -35,4 +35,4 @@ HOSTNAME_MAIL=<hostname>
 HOSTNAME_DB=<hostname>
 ```
 
-This allows us not to put our secrets directly into our source code. The same code will then be sent to the remote github directory.
+This allows us not to put our secrets directly into our source code. This same source code will then be sent to the remote github directory.
