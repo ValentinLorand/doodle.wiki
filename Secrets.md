@@ -18,7 +18,7 @@ Before generating a token, we must define the scopes of the token. A secure prat
 
 Unfortunately, it's not a very secure way because all the actions are done by taking the name of the user. A better secure way would be to create a 'fake' account which is only useful for automatic tasks.
 
-Thanks to Github, it's possible to use a GITHUB_TOKEN directly in the CI. Each time the CI is starting, github create a new token. Then, we can use this token to do some actions like a commit, a merge, a release, a push. 
+Thanks to Github Actions, it is possible to use a GITHUB_TOKEN directly in the CI. Each time the CI is starting, github creates a new token that can only be used once. Then, we can use this token to do some actions like a commit, a merge, a release, a push. In doing so, we can prevent a corrupted CI component to save a token and use it later for malicious purposes.
 
 ## :three: Environment variable
 
