@@ -13,9 +13,9 @@ Here are some Github actions we used:
 
 # Limits 
 
-Here are the two black points that we found in the use of github actions: the management of the credentials of the different services used via the Github actions, and the security of the action itself. Indeed, many services require credentials in order to connect: cloud storage, paid services, access to servers, or simply publishing comments on a repository. As github actions are community based, it is difficult to check the reliability of the commits made there (the same problem exists when using an open-source tool).
+Here are the two drawbacks that we found in the use of github actions: the management of the credentials of the different services used via the Github actions, and the security of the action itself. Indeed, many services require credentials in order to connect: cloud storage, paid services, access to servers, or simply publishing comments on a repository. As github actions are community based, it is difficult to check the reliability of the commits made there (the same problem exists when using an open-source tool).
 
-# Work-arounds
+# Workarounds
 
 We have identified some solutions. First of all there is a certification of github actions, in the sense that they are validated by Github. So they are logically safer than github actions from unknown people. If you can't find a version verified by Github, there is a solution but it takes time: you make a fork of the github action and you check the whole code, and you fix its state so that nobody adds malicious code. To choose within a duplicate, it is preferable to chose the most known Github actions projects as a basis for our fork because they could be tested by other users (we still have to check the code).
 
