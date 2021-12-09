@@ -12,7 +12,7 @@ Thanks to these environment secrets, the CI is able to start all the services of
 
 With github, we can generate a personal token in the user's settings. This token can be used to do some automatic actions as the concerned user. 
 
-Before generating a token, we must define the scopes of the token. A secure pratice is to only select the necessary scopes to reduice as possible de access rights of the token.
+Before generating a token, we must define the scopes of the token. A secure pratice is to only select the necessary scopes to reduce as possible de access rights of the token.
 
 ![](https://github.com/ValentinLorand/doodle/blob/images/images/scopes.png)
 
