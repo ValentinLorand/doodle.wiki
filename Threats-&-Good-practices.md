@@ -18,7 +18,7 @@ Well known librairies are the most targeted ones (E.g. : [UAParser.js,  October 
 Implement security trainings in your company/team :
 1) Send homemade and disabled phishing emails to sensibilize people on phishing
 2) Do not plug in any USB key found in the corridor
-3) Encrypt hard drives, on [Windows using Bitlocker](https://support.microsoft.com/en-us/windows/turn-on-device-encryption-0c453637-bc88-5f74-5105-741561aae838), sous [Linux avec LUKS par exemple](https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system), sur MacOS dans les réglages de Disques ou lors de l'installation.
+3) Encrypt hard drives, on [Windows using Bitlocker](https://support.microsoft.com/en-us/windows/turn-on-device-encryption-0c453637-bc88-5f74-5105-741561aae838), sous [Linux with for example LUKS](https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system), sur MacOS dans les réglages de Disques ou lors de l'installation.
 4) Make local resources only available in LAN and use a VPN to access it from the internet.
 5) Lock your sessions when leaving the computer
 
